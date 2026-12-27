@@ -1,4 +1,6 @@
-# Cómo usar esta carpeta
+# Plan del webfolio
+
+## Cómo usar esta carpeta
 
 Esta carpeta es el contexto del proyecto para Claude Code. No es la app todavía. Claude Code crea la app dentro de ella.
 
@@ -6,8 +8,9 @@ Esta carpeta es el contexto del proyecto para Claude Code. No es la app todavía
 
 ```
 webfolio/
-├── CLAUDE.md                 Reglas y contexto del proyecto (Claude Code lo lee solo)
-├── START-HERE.md             Este archivo
+├── AGENTS.md                 Reglas y contexto del proyecto (Claude y Codex)
+├── CLAUDE.md                 Importa AGENTS.md
+├── plan.md                   Este archivo
 ├── docs/
 │   ├── positioning.md        Mensaje, pilares, reglas de honestidad, voz
 │   ├── tokens.md             Color, tipografía, espaciado, forma, accesibilidad
@@ -29,12 +32,12 @@ webfolio/
 ## Prompt para la sesión 1 (esqueleto y deploy)
 
 ```
-Lee CLAUDE.md y todos los archivos de /docs. Revisa también /content.
+Lee AGENTS.md y todos los archivos de /docs. Revisa también /content.
 
 Hoy solo quiero el esqueleto y el deploy:
 1. Crea un proyecto Next.js con TypeScript, Tailwind y shadcn/ui EN ESTA CARPETA.
    Si create-next-app no permite una carpeta con archivos, créalo en una carpeta temporal
-   y mueve el resultado aquí. No sobrescribas CLAUDE.md, /docs, /content ni /public.
+   y mueve el resultado aquí. No sobrescribas AGENTS.md, CLAUDE.md, plan.md, /docs, /content ni /public.
 2. Configura MDX para leer /content.
 3. Aplica los tokens de /docs/tokens.md como variables CSS y mapea shadcn a ellos.
 4. Carga Inter con next/font.
@@ -53,7 +56,7 @@ Revisa la documentación actual de cada herramienta antes de instalar.
 - Sesión 4: `/work`, Home, About y Contact.
 - Sesión 5: pulido, Lighthouse, Open Graph y dominio.
 
-Cada sesión empieza con: "Lee CLAUDE.md y /docs. Hoy trabajamos en [X]. Dame un plan corto primero."
+Cada sesión empieza con: "Lee AGENTS.md, plan.md y /docs. Hoy trabajamos en [X]. Dame un plan corto primero."
 
 ## Pendientes tuyos (aparecen como TODO en los archivos)
 
@@ -62,3 +65,10 @@ Cada sesión empieza con: "Lee CLAUDE.md y /docs. Hoy trabajamos en [X]. Dame un
 - Texto final del caso RYM.
 - Foto, correo y enlaces para About y Contact.
 - Tipografía final (Inter por defecto) y dominio.
+
+## Orden de trabajo previsto
+1. Esqueleto, tokens, layout y primer deploy.
+2. Componentes firma probados con datos de RYM.
+3. Caso RYM completo desde /content/projects/rym.mdx.
+4. Home, About y Contact.
+5. Pulido: Lighthouse, accesibilidad, Open Graph, dominio.
