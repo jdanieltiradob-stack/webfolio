@@ -17,8 +17,8 @@ Todo lo marcado `TODO:` depende de Daniel. No rellenar con suposiciones.
 /404
 ```
 
-Nav (header): Work, About, Contact. Enlace al CV en el footer y en la home.
-Footer: email, LinkedIn, CV (PDF), año.
+Nav (header): Work, About, Contact.
+Footer: email, LinkedIn, año.
 
 ---
 
@@ -27,15 +27,14 @@ Footer: email, LinkedIn, CV (PDF), año.
 Objetivo: en 30 segundos, entender quién es Daniel, cómo piensa y cuál es su mejor trabajo.
 
 1. **Hero**
-   - Frase de posicionamiento (h1, `display`). `TODO:` Daniel elige entre las opciones de positioning.md.
-   - Una línea: rol, ciudad, disponibilidad. `TODO:` confirmar disponibilidad.
-   - CTA primario: "View case study". Secundario: "Download CV".
+   - Frase de posicionamiento (h1, `display`): la elegida en positioning.md.
+   - Una línea: rol, ciudad, disponibilidad.
+   - CTA primario: "View case study".
 2. **Caso destacado: RYM**
    - Imagen fuerte, título, una línea del problema, tags (Mobile, Redesign, Concept), año.
    - 2 o 3 decisiones clave en lista numerada.
-3. **How I think**
-   - Tres pilares de positioning.md, numerados (número en acento, label en Strong, detalle en Normal).
-   - Cada pilar enlaza a su prueba dentro de un caso.
+3. **Otros proyectos: Proyecto 02 y Dacache**
+   - Título, una línea y estado. Solo aparecen con permiso (`publish: true`).
 4. **Contacto**
    - Frase corta, email, LinkedIn.
 
@@ -70,20 +69,15 @@ Reglas:
 Aplica a RYM. Una historia de decisiones, no un diario de tareas.
 Aclarar al inicio: caso conceptual, auto-iniciado.
 
-Estructura base (fusionar secciones del deck para acortar la lectura):
+Estructura base:
 
-1. **Hero del caso:** título, resumen en una línea, rol, año, duración, herramientas, portada.
-2. **Overview:** qué es, qué hice, qué se logró a nivel de diseño.
-3. **Problem:** diagnóstico con capturas anotadas (`Annotation`).
-4. **Research and insights:** qué se analizó, hallazgos ligados a problemas.
-5. **Design goals:** metas y restricciones, dos columnas.
-6. **Structure:** wireframes e IA, solo lo que sustenta una decisión.
-7. **Design direction:** pilares de diseño.
-8. **Solutions:** tres bloques con `BeforeAfter` (Home discovery, Music discovery, Writing reviews).
-9. **Learnings:** qué aprendí y qué cambiaría.
-10. **Next:** enlace a Contact y CV.
-
-`TODO:` Daniel confirma qué secciones del deck se fusionan o se recortan.
+1. **Hero del caso:** título, resumen, rol, año, herramientas, portada y aviso de caso conceptual.
+2. **Situación.**
+3. **Problema y cómo se sabe:** con capturas de la web móvil.
+4. **Qué quedó fuera.**
+5. **Dos o tres decisiones:** cada una con su razón y su costo.
+6. **Sistema:** componentes y estilos reales de Figma.
+7. **Qué no está comprobado** y siguiente paso.
 
 Reglas:
 - Cada sección abre con la conclusión y luego la evidencia.
@@ -114,13 +108,12 @@ Estado de cada uno:
 3. Trayectoria breve: arquitectura, video y gráfico como base del criterio visual, y la transición a UX/UI. Mención corta.
 4. Herramientas: Figma y las de IA que realmente se usen.
 5. Nota personal corta.
-6. CV descargable.
 
 Foto: `TODO:` Daniel provee.
 
 ## `/contact`
 
-Frase corta, email (`mailto:`), LinkedIn, CV, zona horaria y disponibilidad.
+Frase corta, email (`mailto:`), LinkedIn, zona horaria y disponibilidad.
 Sin formulario en v1.
 `TODO:` confirmar correo y enlaces finales.
 

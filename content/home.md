@@ -1,19 +1,12 @@
 ---
-hero: "TODO: elegir frase (ver docs/positioning.md)"
-context: "UX/UI designer based in Guadalajara, Mexico. TODO: confirmar disponibilidad."
-primaryCta: "View case study"
-secondaryCta: "Download CV"
+hero: "I break complex tasks into smaller decisions."
+context: "UX/UI and product designer in Guadalajara, Mexico. Open to on-site and remote roles."
+description: "UX/UI and product designer in Guadalajara, Mexico. Case studies on finding music, writing reviews and organizing complex products."
+primaryCta: "Read the case"
+contact: "Hiring, or have a project in mind? Write to me."
+email: "jdanieltiradob@gmail.com"
+linkedin: "https://www.linkedin.com/in/josedtiradob/"
 ---
 
-## How I think
-
-1. **Scope the problem first.**
-   TODO: una frase y enlace a la prueba en el caso RYM.
-2. **Read complex experiences clearly.**
-   TODO: una frase y enlace a la prueba en el caso RYM.
-3. **Design for the team that builds it.**
-   TODO: una frase y enlace a la prueba (sistemas, documentación, handoff).
-
-## Contact
-
-TODO: frase corta de cierre.
+Los nombres, resúmenes y etiquetas de los proyectos salen de su archivo en content/projects.
+Correo y LinkedIn aparecen en el sitio cuando dejan de decir TODO.

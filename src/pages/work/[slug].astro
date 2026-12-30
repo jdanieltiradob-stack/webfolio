@@ -1,0 +1,28 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Screens from '../../components/Screens.astro';
+import { getProjects, pending } from '../../lib/content';
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project, i) => ({
+    params: { slug: project.id },
+    props: { project, next: projects.length > 1 ? projects[(i + 1) % projects.length] : null },
+  }));
+}
+const { project, next } = Astro.props;
+const { Content } = await render(project);
+const d = project.data;
+const facts = [['Role', d.role], ['Year', d.year], ['Tools', d.tools.join(', ')]].filter(([, v]) => !pending(v));
+---
+<Base title={d.name} description={d.summary}>
+  <article>
+    <header class="case-head">
+      <p class="label">{d.label}{!d.publish && <span class="todo"> [draft, not public]</span>}</p>
+      <h1>{d.title}</h1>
+      <dl>{facts.map(([k, v]) => <div><dt class="label">{k}</dt><dd>{v}</dd></div>)}</dl>
+    </header>
+    <div class="prose"><Content components={{ Screens }} /></div>
+  </article>
+  {next && <a class="next" href={`/work/${next.id}/`}><span class="label">Next project</span><span class="next-name">{next.data.name} <span aria-hidden="true">→</span></span></a>}
+</Base>

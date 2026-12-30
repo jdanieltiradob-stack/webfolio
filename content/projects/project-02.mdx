@@ -1,28 +1,59 @@
 ---
-title: "TODO"
+title: "Weight-loss clinic website"
 slug: project-02
+name: "Weight-loss clinic"
+label: "Client project, in development"
+order: 2
 tier: project
-status: "TODO: shipped | in-progress | concept"
-client: "TODO"
+status: in-progress
+client: "Private clinic"
 type: "Website"
-role: "TODO"
-year: "TODO"
+role: "Client interview, structure, content and design system"
+year: "2026"
 timeline: "TODO"
-tools: []
-summary: "TODO"
+tools: ["Figma", "Claude", "Codex"]
+summary: "Presenting an alternative to weight-loss medication without blaming the people who use it."
 cover: "/projects/project-02/cover.webp"
 featured: false
-publish: false
+publish: true
 ---
 
-Cliente del sector salud. No incluir datos de pacientes ni información personal. Confirmar permiso antes de publicar.
+This website is still in development. The desktop pages are designed. The medical content needs the doctor's approval, and the mobile version is pending.
 
-TODO: contexto en 2 o 3 frases.
+## The situation
 
-## What I did
+A bariatric surgeon wanted a website that explained the value of treatment with a full team, including nutrition and psychology. I interviewed the doctor, turned the conversation into requirements and proposed a new site.
 
-TODO
+## The problem
 
-## Result
+Many people now compare surgery with GLP-1 medication. The doctor wanted to offer an alternative without attacking the medication or the people who use it.
 
-TODO: solo si es real.
+## The decision: explain, don't attack
+
+I gave the subject its own guide.
+
+- It starts by saying that the medication works and helps many people.
+- It explains why weight can come back, without blaming anyone.
+- It says who each option may suit, instead of naming a winner.
+
+**The cost:** the guide is a supporting page, so some visitors will not see it. It is linked from the treatment pages, where people ask if an option is right for them.
+
+## One rule in the system
+
+Red is reserved for booking an assessment. No other action uses it, so the main step stays clear on every page. Errors use a darker red and always come with a message.
+
+<Screens cards items={[
+  { src: 'clinic/form-empty', alt: 'Booking form with name, phone, email and a privacy notice checkbox. The button is red.' },
+  { src: 'clinic/form-errors', alt: 'The same form with missing fields outlined in dark red and a message under each one.' },
+  { src: 'clinic/form-failed', alt: 'The same form with a message at the top: the request could not be sent, check your connection and try again.' }
+]} caption="The booking form when empty, with missing fields, and when sending fails. Messages in brackets are draft copy." />
+
+## My role
+
+I led the client interview, the structure and the main design decisions. I defined the tokens, spacing, buttons and cards, and started building them by hand in Figma. AI agents helped me build out the remaining pieces and speed up benchmarking.
+
+I worked with a project manager, who was the direct link to the doctor and shared early requirements, existing documentation and a small set of earlier prototypes.
+
+## What I don't know yet
+
+The interview was with the doctor, not with patients. Before launch, I would check with patients that the guide feels clear and fair.

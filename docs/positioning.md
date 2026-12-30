@@ -32,7 +32,7 @@ Cada pilar se prueba con evidencia concreta. Sin evidencia, no entra al sitio.
 Antes de dibujar, define el problema, sus restricciones y qué no se va a resolver.
 
 Evidencia disponible:
-- RYM: diagnóstico de la app móvil actual, hallazgos mapeados a problemas concretos, metas de diseño con restricciones.
+- RYM: diagnóstico de la web móvil actual (RYM no tiene app nativa), hallazgos mapeados a problemas concretos, metas de diseño con restricciones.
 - RYM: explorar cómo simplificar la escritura de reseñas. Falta validar el recorrido.
 - `TODO:` agregar 1 ejemplo de otro proyecto (por confirmar) con el mismo patrón.
 
@@ -41,7 +41,7 @@ Lee una experiencia como un usuario y como un evaluador. Encuentra dónde se rom
 
 Evidencia disponible:
 - RYM: análisis heurístico de flujos actuales, con anotaciones numeradas sobre la interfaz real.
-- RYM: decisión de divulgación progresiva en la página de álbum y curaduría de comunidad como modelo de descubrimiento.
+- RYM: curaduría de comunidad como modelo de descubrimiento. La página de álbum quedó fuera del alcance.
 - `TODO:` mencionar el método (heurísticas usadas) solo si se puede nombrar con precisión.
 
 ### 3. Trabajar con desarrollo y documentar
@@ -93,11 +93,10 @@ Son adjetivos que todos usan. En el sitio no se declaran, se demuestran.
 2. "UX/UI designer. I scope messy problems and design what ships."
 3. "I define the problem first. Then I design the way out."
 
-`TODO:` Daniel elige una o pide variantes.
+**Elegida para la primera versión (2026-12-30):** "I break complex tasks into smaller decisions."
 
 ### Subtítulo posible
-"Based in Guadalajara, Mexico. Open to UX/UI and product design roles, remote or on-site."
-`TODO:` confirmar disponibilidad y formato de trabajo antes de publicar.
+"UX/UI and product designer in Guadalajara, Mexico. Open to on-site and remote roles."
 
 ---
 
@@ -105,8 +104,8 @@ Son adjetivos que todos usan. En el sitio no se declaran, se demuestran.
 
 1. **Hero:** una frase de posicionamiento + una línea de contexto (rol, ciudad, disponibilidad).
 2. **Caso destacado:** RYM, con una imagen fuerte, el problema en una línea y 2 o 3 decisiones clave.
-3. **Cómo pienso:** los tres pilares en una sección corta, cada uno con una prueba enlazada al caso.
-4. **Contacto:** email, LinkedIn y CV.
+3. **Otros proyectos:** Proyecto 02 y Dacache. Los pilares ya no van en la Home: los casos deben demostrarlos.
+4. **Contacto:** email y LinkedIn.
 
 No poner: barra de skills con porcentajes, logos de herramientas en bucle, testimonios inventados, "scroll down" animado.
 
@@ -130,7 +129,6 @@ Cada sección abre con la conclusión y luego muestra la evidencia.
 - Video y gráfico: solo mención, como parte del criterio visual.
 - Herramientas: Figma y las de IA que se usen realmente.
 - Una nota personal corta, sin relleno.
-- CV descargable.
 
 La arquitectura y el video quedan **fuera de la home**. Aparecen como mención en About o como dato curioso.
 
@@ -138,8 +136,6 @@ La arquitectura y el video quedan **fuera de la home**. Aparecen como mención e
 
 ## Qué sigue pendiente
 
-- `TODO:` elegir frase del hero.
-- `TODO:` definir 1 caso adicional además de RYM, o aceptar lanzar solo con RYM.
 - `TODO:` confirmar qué trabajo de otros proyectos se puede mostrar y con qué nivel de detalle.
 - `TODO:` foto para About.
 - `TODO:` confirmar dominio y correo de contacto.

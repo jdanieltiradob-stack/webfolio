@@ -1,49 +1,88 @@
 ---
-title: "RYM mobile redesign"
+title: "RYM: finding music and writing reviews on a phone"
 slug: rym
+name: "RYM"
+label: "Self-initiated concept"
+order: 1
+publish: true
 tier: case-study
 status: concept
 client: "Self-initiated"
-type: "Mobile app redesign"
-role: "UX/UI designer (research, IA, UI)"
-year: "TODO"
-timeline: "TODO"
+type: "Mobile app concept"
+role: "Solo: heuristic review, benchmark, information architecture, wireframes and UI"
+year: "2024 to 2025"
+timeline: "October 2024 to May 2025"
 tools: ["Figma"]
-summary: "TODO: una línea con el problema, no con la tarea."
+summary: "Finding music and writing a review on a small screen, without losing the depth that makes RYM useful."
 cover: "/projects/rym/cover.webp"
 featured: true
 ---
 
-{/* Contenido pendiente. Se genera a partir del texto de los slides del deck de RYM. */}
+This is a self-initiated concept. It is not affiliated with Rate Your Music, and it was never built or tested with users.
 
-## Overview
+## The situation
 
-TODO
+Rate Your Music (RYM) is a music database built by its community: ratings, long reviews, genres and lists. It has no native app, and its mobile website carries the density of the desktop version onto a phone.
 
-## Problem
+I designed an app concept for two tasks: finding music and writing a review.
 
-TODO
+## The problem
 
-## Research and insights
+I did a heuristic review of the mobile website and compared it with Musicboard, Album of the Year, Discogs and Last.fm. I did not interview users, so these are my findings, not theirs.
 
-TODO
+1. **Browsing starts with long lists.** If you don't know what you are looking for, the genre pages ask you to read a lot of text first.
+2. **Reviews come late.** On an album page they sit below a long block of metadata.
+3. **Writing has no clear starting point.** You need to find the album first, then the review action among several similar buttons.
 
-## Design goals
+## What I left out
 
-TODO
+The album page. It is where RYM is most dense, and it needs its own round of design. It is the next step for this project.
 
-## Structure
+## Decision 1: reviewing gets a place in the main navigation
 
-TODO
+The bottom bar has five sections: Home, Search, Review, Lists and Profile. You can start a review from any of them, or from an album.
 
-## Design direction
+**Why:** reviews are what RYM has and streaming services don't. The action should be easy to find.
 
-TODO
+**The cost:** the bar only fits five sections, and one now belongs to a task that many people may never do. I would check this first with real users.
 
-## Solutions
+## Decision 2: the community leads discovery
 
-TODO
+Genres become a visual grid. Each genre page opens with its top-rated albums and lists made by members, instead of a long description.
 
-## Learnings
+**Why:** people come to RYM for the judgment of other listeners. Copying the recommendations of a streaming app would hide that.
 
-TODO
+**The cost:** highly rated albums get more attention, so newer or less known music could be harder to find.
+
+<Screens
+  caption="Search opens with community activity and a genre grid. Each genre leads to subgenres, top-ranked albums and community lists."
+  items={[
+    { src: 'rym/search', alt: 'Search screen with trending albums and a grid of genres' },
+    { src: 'rym/genre', alt: 'Ambient genre screen with subgenres, top-ranked albums and community lists' },
+  ]}
+/>
+
+## Decision 3: the album stays in view while you write
+
+The selected album sits at the top of the form. Title and review come first. Extra details come after.
+
+**Why:** a review is about one specific record. Keeping it visible helps you stay oriented in a long form.
+
+**The cost:** the album takes space away from the text field, which matters more once the keyboard is open.
+
+<Screens
+  caption="The empty review form. The album and its actions stay above the text, and Review is marked in the navigation bar."
+  items={[{ src: 'rym/review', alt: 'Write your review screen with the album at the top, followed by title, review, extra information and attribution' }]}
+/>
+
+## From screens to a system
+
+I built the screens from shared parts in Figma: buttons, navigation, search, text fields, star ratings, cards and overlays, with their states. Text, color and shadow styles are defined once and reused.
+
+## What I don't know yet
+
+- Whether people find and finish a review more easily.
+- Whether frequent contributors and casual visitors need different things from the home screen.
+- Whether a Review tab deserves its place in the bar.
+
+If I started again, I would talk to RYM users before comparing competitors. Next, I will design the album page and test the path from an album to a finished review.

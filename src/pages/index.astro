@@ -1,0 +1,42 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import { getHome, getProjects } from '../lib/content';
+import genre from '../assets/rym/genre.png';
+import review from '../assets/rym/review.png';
+const home = await getHome();
+const projects = await getProjects();
+const lead = projects.find((p) => p.data.featured)!;
+const rest = projects.filter((p) => p !== lead);
+const hero = home.hero.replace(/\.$/, '');
+---
+<Base>
+  <section class="hero">
+    <p class="label">{home.context}</p>
+    <h1>{hero}<em>.</em></h1>
+  </section>
+  <section id="work" aria-labelledby="work-title">
+    <div class="line"><h2 id="work-title" class="label">Selected work</h2></div>
+    <article class="cover">
+      <div class="caption">
+        <p class="label">{lead.data.label}</p>
+        <h3>{lead.data.name}</h3>
+        <p class="lead">{lead.data.summary}</p>
+        <a class="link" href={`/work/${lead.id}/`} aria-label={`Read the ${lead.data.name} case`}>{home.primaryCta} <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="stage">
+        <Image class="phone" src={genre} widths={[360, 560, 802]} sizes="(max-width: 760px) 40vw, 21vw" loading="eager" alt="Genre screen for Ambient with subgenres, top-ranked albums and community lists" />
+        <Image class="phone" src={review} widths={[360, 560, 802]} sizes="(max-width: 760px) 40vw, 21vw" loading="eager" alt="Review form with the selected album pinned above the title and review fields" />
+      </div>
+    </article>
+    {rest.map((p) => (
+      <article class="row">
+        <p class="label">{p.data.label}{!p.data.publish && <span class="todo"> [draft, not public]</span>}</p>
+        <div>
+          <h3><a href={`/work/${p.id}/`}>{p.data.name}</a></h3>
+          <p class="lead">{p.data.summary}</p>
+        </div>
+      </article>
+    ))}
+  </section>
+</Base>
