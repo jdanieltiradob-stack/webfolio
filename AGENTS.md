@@ -121,6 +121,16 @@ Grid: 5 columnas en desktop, gutter 20.
 - Hablar de decisiones y razones: qué problema, qué decidí, por qué, qué resultó.
 - Resultados con números solo si son reales y están en el contenido fuente.
 
+## Reparto de trabajo entre Claude Code y Codex
+
+- Claude Code analiza la estructura del sitio, el orden de las secciones y el recorrido de lectura de cada caso.
+- Codex se encarga de la dirección visual, la composición, la tipografía, el espaciado, las animaciones y la coherencia entre móvil y escritorio.
+- Si una propuesta visual requiere reorganizar contenido, Codex deja la observación para que Claude Code la evalúe con Daniel.
+
+### Para la próxima revisión de Claude Code
+
+Revisar si alguien que recorre la portada en 30 segundos identifica el perfil de Daniel, distingue RYM como caso principal y descubre la clínica y Dacache. En RYM, evaluar si conviene mostrar una pantalla antes de la segunda decisión para conectar el problema con la solución. Son preguntas abiertas, sin cambios aprobados.
+
 ## Cómo trabajar
 1. Para cambios grandes, da primero un plan de 5 líneas o menos y espera mi visto bueno.
 2. Cambios pequeños y commits claros (`feat:`, `fix:`, `content:`, `style:`).
